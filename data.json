@@ -110,13 +110,6 @@
       "includeHeader": true,
       "dates": {}
     },
-    "collections": [
-      {
-        "id": "collection_8dadd07d154f4ad789a1d33e7167bf8d",
-        "section": "jewelry",
-        "name": "тест",
-        "description": "ололол"
-      }
-    ]
+    "collections": []
   }
 }
