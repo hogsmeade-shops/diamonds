@@ -3182,6 +3182,9 @@ body{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d
 .collection-editor .collection-switch>label{grid-column:1/-1;margin:0}
 .collection-editor .collection-switch>select,.collection-editor .collection-switch>button{margin:0}
 .collection-editor .collection-switch>button{display:inline-flex;align-items:center;justify-content:center;padding:0 12px}
+.collection-editor #collectionDelete{margin-right:auto}
+.collection-editor #collectionDelete[hidden],.collection-editor #collectionDeleteHint[hidden]{display:none}
+.collection-editor #collectionDelete:disabled{opacity:.45;cursor:not-allowed}
 .sorting-editor{width:min(1000px,96vw);max-width:1000px;max-height:90vh;display:flex;flex-direction:column;gap:10px;padding:18px}
 .sorting-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}.sorting-heading h3{margin:0}
 .sorting-layout{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:16px;min-height:0;overflow:auto}
@@ -7384,6 +7387,14 @@ App.Collections = {
         try{settings.collections=list;App.Storage.write(App.Workspace.settingsKey(),settings);App.State.products=oldProducts.map(p=>p.collectionId===record.id?Object.assign({},p,{section:record.section,collection:record.name}):p);App.Storage.saveProducts();}
         catch(error){App.State.products=oldProducts;if(oldSettings===null)localStorage.removeItem(App.Workspace.settingsKey());else localStorage.setItem(App.Workspace.settingsKey(),oldSettings);throw error;}
     },
+    productsInRecord:function(record){
+        return App.State.products.filter(p=>p.collectionId===record.id||(!p.collectionId&&this.section(p.section)===record.section&&p.collection===record.name));
+    },
+    removeRecord:function(id){
+        var list=this.list(),record=list.find(c=>c.id===id);if(!record)throw new Error('коллекция уже удалена');
+        if(this.productsInRecord(record).length)throw new Error('сначала перенесите или удалите товары этой коллекции');
+        var settings=App.Workspace.getSettings();settings.collections=list.filter(c=>c.id!==id);App.Storage.write(App.Workspace.settingsKey(),settings);
+    },
     fillProductForm:function(preferred){
         var section=document.getElementById('simpleSection'),select=document.getElementById('simpleCollection');if(!section||!select)return;
         var value=preferred??select.value,list=this.list().filter(c=>c.section===section.value);select.replaceChildren(new Option(list.length?'выберите коллекцию':'сначала создайте коллекцию',''));
@@ -7396,7 +7407,10 @@ App.Collections = {
         document.getElementById('collectionsEditor')?.remove();var esc=App.UI.escapeHtml,modal=document.createElement('div');modal.id='collectionsEditor';modal.className='modal-overlay';
         modal.innerHTML='<section class="modal collection-editor" role="dialog" aria-modal="true" aria-labelledby="collectionsTitle"><h3 id="collectionsTitle">Коллекции</h3><div class="collection-switch"><label for="collectionPicker">Существующая коллекция</label><select id="collectionPicker"><option value="">новая коллекция</option>'+this.list().map(c=>'<option value="'+esc(c.id)+'">'+esc(this.sectionName(c.section)+' · '+c.name)+'</option>').join('')+'</select><button type="button" id="collectionNew">новая</button></div><p class="sf-hint">название и описание общие для всех изделий коллекции, включая разные типы бижутерии.</p><label>Раздел<select id="collectionSection"><option value="jewelry">Ювелирные изделия</option><option value="costume">Бижутерия</option></select></label><label>Название коллекции<input id="collectionName" autocomplete="off"></label><label>Описание коллекции<textarea id="collectionText" rows="5"></textarea></label><p class="sf-hint">изменения применятся ко всем товарам этой коллекции.</p><div class="modal-buttons"><button type="button" id="collectionSave">сохранить коллекцию</button><button type="button" id="collectionClose">закрыть</button></div><p id="collectionError" role="status"></p></section>';
         document.body.appendChild(modal);var picker=modal.querySelector('#collectionPicker'),section=modal.querySelector('#collectionSection'),name=modal.querySelector('#collectionName'),description=modal.querySelector('#collectionText');
-        function fill(value){var c=App.Collections.list().find(c=>c.id===value);picker.value=c?.id||'';section.value=c?.section||document.getElementById('simpleSection')?.value||'jewelry';name.value=c?.name||'';description.value=c?.description||'';}
+        var remove=document.createElement('button');remove.type='button';remove.id='collectionDelete';remove.textContent='удалить коллекцию';remove.setAttribute('aria-describedby','collectionDeleteHint');modal.querySelector('.modal-buttons').prepend(remove);
+        var hint=document.createElement('p');hint.id='collectionDeleteHint';hint.className='sf-hint';modal.querySelector('.modal-buttons').before(hint);
+        function fill(value){var c=App.Collections.list().find(c=>c.id===value);picker.value=c?.id||'';section.value=c?.section||document.getElementById('simpleSection')?.value||'jewelry';name.value=c?.name||'';description.value=c?.description||'';remove.hidden=!c;remove.disabled=!!c&&App.Collections.productsInRecord(c).length>0;hint.hidden=!remove.disabled;hint.textContent=remove.disabled?'сначала перенесите или удалите товары этой коллекции':'';modal.querySelector('#collectionError').textContent='';}
+        remove.onclick=function(){try{var c=App.Collections.list().find(c=>c.id===picker.value);if(!c)throw new Error('выберите коллекцию');if(!confirm('Удалить пустую коллекцию «'+c.name+'»?'))return;App.Collections.removeRecord(c.id);modal.remove();App.Products.render();App.Collections.fillProductForm();App.UI.showToast('коллекция удалена; сохраните изменения на GitHub');}catch(error){modal.querySelector('#collectionError').textContent=error.message;}};
         picker.onchange=()=>fill(picker.value);modal.querySelector('#collectionNew').onclick=()=>{fill('');name.focus();};modal.querySelector('#collectionClose').onclick=()=>modal.remove();
         modal.querySelector('#collectionSave').onclick=function(){try{
             var record={id:picker.value||'collection_'+crypto.randomUUID().replace(/-/g,''),section:section.value,name:name.value.trim(),description:description.value.trim()};App.Collections.saveRecord(record);
