@@ -1,0 +1,107 @@
+{
+  "format": "hogsmeade-shop",
+  "version": 1,
+  "shop": "diamonds",
+  "products": [],
+  "templates": [
+    {
+      "id": "diamonds-jewelry",
+      "name": "украшение · витрина Diamond’s",
+      "fields": [
+        {
+          "id": "name",
+          "name": "Название",
+          "type": "text",
+          "placeholder": "Cherry Heart",
+          "enabled": true,
+          "required": true,
+          "showInCatalog": true,
+          "showInDelivery": true
+        },
+        {
+          "id": "image",
+          "name": "Витринное изображение · с фоном",
+          "type": "url",
+          "placeholder": "https://…",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": true
+        },
+        {
+          "id": "tagline",
+          "name": "Короткая подпись на витрине",
+          "type": "text",
+          "placeholder": "сердце вишневого цвета",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": false
+        },
+        {
+          "id": "composition",
+          "name": "Состав: металл, камни и другое",
+          "type": "textarea",
+          "placeholder": "Серебро 925, оникс…",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": true
+        },
+        {
+          "id": "badge",
+          "name": "Пометка",
+          "type": "text",
+          "placeholder": "✧ NEW ✧",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": true
+        },
+        {
+          "id": "price",
+          "name": "Цена",
+          "type": "number",
+          "placeholder": "190",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": true,
+          "showInDelivery": true
+        },
+        {
+          "id": "cutout",
+          "name": "Изображение без фона · для доставки",
+          "type": "url",
+          "placeholder": "https://…",
+          "enabled": true,
+          "required": false,
+          "showInCatalog": false,
+          "showInDelivery": true
+        }
+      ],
+      "contexts": {
+        "catalog": {
+          "cardTemplate": "[table][tr][td bg={{badgeBg}} border={{badgeBg}} align=center]\n[color=#FFF0F3][size=100]{{badge}}[/size][/color]\n[/td][/tr]\n[tr][td bg=#FFF0F3 border=#FFF0F3 align=center]\n[center][width=150][img]{{image}}[/img][/width][/center]\n[color=#5A2037][size=140][font=Georgia1]{{name}}[/font][/size][/color]\n{{#tagline}}[color=#5A2037][size=95]{{tagline}}[/size][/color]{{/tagline}}\n[/td][/tr]\n[tr][td bg={{paymentBg}} border={{paymentBg}} align=center]\n{{payment}}\n[/td][/tr][/table]"
+        },
+        "delivery_hogsmeade": {
+          "cardTemplate": "[deliveryDDK title=\"{{name}}\" collection=\"{{collection}}\" photo=\"{{image}}\" cutout=\"{{cutout}}\" recipient=\"{{recipient}}\"{{#sender}} sender=\"{{sender}}\"{{/sender}}]{{collectionDescription}}{{#note}} [quote]{{note}}[/quote]{{/note}}[/deliveryDDK]"
+        },
+        "delivery_hogwarts": {
+          "cardTemplate": "[b]{{name}}[/b]\n[img]{{image}}[/img]\n{{collectionDescription}}\n{{payment}}"
+        }
+      }
+    }
+  ],
+  "deliveryProfiles": [],
+  "catalogName": "",
+  "currentDeliveryProfileId": "hogsmeade",
+  "settings": {
+    "paymentAccount": "327",
+    "paymentCommentMode": "name",
+    "collections": []
+  },
+  "skuRegistry": {
+    "version": 1,
+    "owners": {}
+  }
+}
