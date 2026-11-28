@@ -2,30 +2,7 @@
   "format": "hogsmeade-shop",
   "version": 1,
   "shop": "diamonds",
-  "products": [
-    {
-      "section": "jewelry",
-      "productType": "Кольцо",
-      "collectionId": "collection_8dadd07d154f4ad789a1d33e7167bf8d",
-      "category": "Кольцо",
-      "group": "Кольцо",
-      "collection": "тест",
-      "name": "«троооль в подземельях!»",
-      "templateId": "diamonds-jewelry",
-      "fieldData": {
-        "name": "«троооль в подземельях!»",
-        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/ca325b3f56f2b941cdb3e2818e5bb3c58190a1a2/images/jewelry/%D1%82%D0%B5%D1%81%D1%82-89f5c565/storefront/DM-001-d3300b56.png",
-        "tagline": "красота",
-        "composition": "серебро",
-        "badge": "новое",
-        "price": "190",
-        "cutout": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/184ed3d24696a9a0427b0ca3972b60478cd28144/images/jewelry/%D1%82%D0%B5%D1%81%D1%82-89f5c565/cutout/DM-001-12727060.png"
-      },
-      "shop": "diamonds",
-      "id": 1795900406373,
-      "sku": "DM-001"
-    }
-  ],
+  "products": [],
   "templates": [
     {
       "id": "diamonds-jewelry",
