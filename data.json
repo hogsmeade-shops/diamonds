@@ -2884,6 +2884,138 @@
       "shop": "diamonds",
       "id": 1795967751386,
       "sku": "DM-133"
+    },
+    {
+      "section": "costume",
+      "productType": "Брошь",
+      "collectionId": "collection_d17fca35bc1f4612aa8085f964432e4f",
+      "category": "Брошь",
+      "group": "Брошь",
+      "collection": "Фруктовый сад",
+      "name": "Брошь Фруктоког",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "Брошь Фруктоког",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/d04547d05843b1ff29e09f33850d299c1adc08a7/images/costume/%D1%84%D1%80%D1%83%D0%BA%D1%82%D0%BE%D0%B2%D1%8B%D0%B9-%D1%81%D0%B0%D0%B4-e099d909/storefront/DM-134-45ac85c8.png",
+        "tagline": "АКЦИЯ: любой представитель фруктокога может заказать персональную булавку.",
+        "composition": "",
+        "badge": "✦ ФРУКТОКОГ ✦",
+        "price": "13",
+        "cutout": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/549b490fdce67d1d961bf8ae4dfb03584d9fa67a/images/costume/%D1%84%D1%80%D1%83%D0%BA%D1%82%D0%BE%D0%B2%D1%8B%D0%B9-%D1%81%D0%B0%D0%B4-e099d909/cutout/DM-134-8a8526f4.png"
+      },
+      "shop": "diamonds",
+      "id": 1796038803020,
+      "sku": "DM-134"
+    },
+    {
+      "section": "costume",
+      "productType": "Брошь",
+      "collectionId": "collection_977c95a217b4405688a45304a9d7e02e",
+      "category": "Брошь",
+      "group": "Брошь",
+      "collection": "Птицы",
+      "name": "Перелётные",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "Перелётные",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/002407e057b1602dabab68ffd1d386ed2a8a9e1e/images/costume/%D0%BF%D1%82%D0%B8%D1%86%D1%8B-89d46ba2/storefront/DM-135-b22df894.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "✦ ПТИЦЫ ✦",
+        "price": "10",
+        "cutout": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/c33210f39873c0ddbcd10c3b00206081a42d9ab9/images/costume/%D0%BF%D1%82%D0%B8%D1%86%D1%8B-89d46ba2/cutout/DM-135-3ad49522.png"
+      },
+      "shop": "diamonds",
+      "id": 1796038901226,
+      "sku": "DM-135"
+    },
+    {
+      "section": "costume",
+      "productType": "Брошь",
+      "collectionId": "collection_977c95a217b4405688a45304a9d7e02e",
+      "category": "Брошь",
+      "group": "Брошь",
+      "collection": "Птицы",
+      "name": "тРИО",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "тРИО",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/6da68da582905ea8843d70621add5b6f529c7405/images/costume/%D0%BF%D1%82%D0%B8%D1%86%D1%8B-89d46ba2/storefront/DM-136-cccbb154.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "✦ ПТИЦЫ ✦",
+        "price": "10",
+        "cutout": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/3056fe200ebfb9c4b5a80c3d141ae195b3dde3ad/images/costume/%D0%BF%D1%82%D0%B8%D1%86%D1%8B-89d46ba2/cutout/DM-136-638ffda7.png"
+      },
+      "shop": "diamonds",
+      "id": 1796038940066,
+      "sku": "DM-136"
+    },
+    {
+      "section": "costume",
+      "productType": "Брошь",
+      "collectionId": "collection_977c95a217b4405688a45304a9d7e02e",
+      "category": "Брошь",
+      "group": "Брошь",
+      "collection": "Птицы",
+      "name": "Пеший перелёт",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "Пеший перелёт",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/d4ef8a86fe685a3396b322b81723ad59b88710de/images/costume/%D0%BF%D1%82%D0%B8%D1%86%D1%8B-89d46ba2/storefront/DM-137-94997ff9.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "✦ ПТИЦЫ ✦",
+        "price": "10",
+        "cutout": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/ec1769482c8f50d023a5fa9af6eb03e7379d0b07/images/costume/%D0%BF%D1%82%D0%B8%D1%86%D1%8B-89d46ba2/cutout/DM-137-17cc8a04.png"
+      },
+      "shop": "diamonds",
+      "id": 1796038988176,
+      "sku": "DM-137"
+    },
+    {
+      "section": "costume",
+      "productType": "Брошь",
+      "collectionId": "collection_977c95a217b4405688a45304a9d7e02e",
+      "category": "Брошь",
+      "group": "Брошь",
+      "collection": "Птицы",
+      "name": "Кормушка",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "Кормушка",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/8a05ec21f7709787736809789eb3fd18a21dbae0/images/costume/%D0%BF%D1%82%D0%B8%D1%86%D1%8B-89d46ba2/storefront/DM-138-aa95de6d.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "✦ ПТИЦЫ ✦",
+        "price": "10",
+        "cutout": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/4aaca9c8330e6b786e875e3ce7ba25bb57bd596f/images/costume/%D0%BF%D1%82%D0%B8%D1%86%D1%8B-89d46ba2/cutout/DM-138-7dfafba3.png"
+      },
+      "shop": "diamonds",
+      "id": 1796039067157,
+      "sku": "DM-138"
+    },
+    {
+      "section": "costume",
+      "productType": "Брошь",
+      "collectionId": "collection_977c95a217b4405688a45304a9d7e02e",
+      "category": "Брошь",
+      "group": "Брошь",
+      "collection": "Птицы",
+      "name": "Витрижик",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "Витрижик",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/da27a1a6d20bf9b8733093d9ad93a3af3aebace1/images/costume/%D0%BF%D1%82%D0%B8%D1%86%D1%8B-89d46ba2/storefront/DM-139-25c2bc37.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "✦ ФРУКТОКОГ ✦",
+        "price": "10",
+        "cutout": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/03316341406d16063f510f6f9447cf67a6d5804b/images/costume/%D0%BF%D1%82%D0%B8%D1%86%D1%8B-89d46ba2/cutout/DM-139-f7fa3d3a.png"
+      },
+      "shop": "diamonds",
+      "id": 1796039182093,
+      "sku": "DM-139"
     }
   ],
   "templates": [
@@ -3111,7 +3243,13 @@
       "DM-130": "1795967571316",
       "DM-131": "1795967639334",
       "DM-132": "1795967720544",
-      "DM-133": "1795967751386"
+      "DM-133": "1795967751386",
+      "DM-134": "1796038803020",
+      "DM-135": "1796038901226",
+      "DM-136": "1796038940066",
+      "DM-137": "1796038988176",
+      "DM-138": "1796039067157",
+      "DM-139": "1796039182093"
     }
   },
   "catalogName": "",
@@ -3120,8 +3258,8 @@
     "paymentAccount": "327",
     "paymentCommentMode": "sku",
     "storefront": {
-      "layout": "jewelry",
-      "categoryTitle": "Колье и ожерелья",
+      "layout": "costume",
+      "categoryTitle": "БРОШИ",
       "categorySubtitle": "",
       "includeHeader": true,
       "dates": {}
