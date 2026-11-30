@@ -3016,6 +3016,204 @@
       "shop": "diamonds",
       "id": 1796039182093,
       "sku": "DM-139"
+    },
+    {
+      "section": "jewelry",
+      "productType": "Подвеска",
+      "collectionId": "collection_4855349e9f2c44cb8a0fd82f79624432",
+      "category": "Подвеска",
+      "group": "Подвеска",
+      "collection": "Осень | Пустой ценник 1111",
+      "name": "«Дуб»",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "«Дуб»",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/d9fdf39e4880e0838da2c87bef90ae68155d1862/images/jewelry/%D0%BE%D1%81%D0%B5%D0%BD%D1%8C-%D0%BF%D1%83%D1%81%D1%82%D0%BE%D0%B9-%D1%86%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA-1111-cc97c360/storefront/DM-140-7e0df69b.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "",
+        "price": "",
+        "cutout": ""
+      },
+      "shop": "diamonds",
+      "id": 1796043770524,
+      "sku": "DM-140"
+    },
+    {
+      "section": "jewelry",
+      "productType": "Подвеска",
+      "collectionId": "collection_4855349e9f2c44cb8a0fd82f79624432",
+      "category": "Подвеска",
+      "group": "Подвеска",
+      "collection": "Осень | Пустой ценник 1111",
+      "name": "«Вяз»",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "«Вяз»",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/c0c559c0ac19a92c6ae8786d0ee719847979bf9a/images/jewelry/%D0%BE%D1%81%D0%B5%D0%BD%D1%8C-%D0%BF%D1%83%D1%81%D1%82%D0%BE%D0%B9-%D1%86%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA-1111-cc97c360/storefront/DM-141-4d0d4247.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "",
+        "price": "",
+        "cutout": ""
+      },
+      "shop": "diamonds",
+      "id": 1796043979489,
+      "sku": "DM-141"
+    },
+    {
+      "section": "jewelry",
+      "productType": "Подвеска",
+      "collectionId": "collection_4855349e9f2c44cb8a0fd82f79624432",
+      "category": "Подвеска",
+      "group": "Подвеска",
+      "collection": "Осень | Пустой ценник 1111",
+      "name": "Клён",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "Клён",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/a585ec1be18b3f564ac88c2c8b16eb87d74da943/images/jewelry/%D0%BE%D1%81%D0%B5%D0%BD%D1%8C-%D0%BF%D1%83%D1%81%D1%82%D0%BE%D0%B9-%D1%86%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA-1111-cc97c360/storefront/DM-142-7b7a39da.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "",
+        "price": "",
+        "cutout": ""
+      },
+      "shop": "diamonds",
+      "id": 1796058397968,
+      "sku": "DM-142"
+    },
+    {
+      "section": "jewelry",
+      "productType": "Подвеска",
+      "collectionId": "collection_4855349e9f2c44cb8a0fd82f79624432",
+      "category": "Подвеска",
+      "group": "Подвеска",
+      "collection": "Осень | Пустой ценник 1111",
+      "name": "«Гинкго»",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "«Гинкго»",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/17ecf39636c5442ae3ca4622d91a7eca9a59732f/images/jewelry/%D0%BE%D1%81%D0%B5%D0%BD%D1%8C-%D0%BF%D1%83%D1%81%D1%82%D0%BE%D0%B9-%D1%86%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA-1111-cc97c360/storefront/DM-143-2e918862.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "",
+        "price": "",
+        "cutout": ""
+      },
+      "shop": "diamonds",
+      "id": 1796058424122,
+      "sku": "DM-143"
+    },
+    {
+      "section": "jewelry",
+      "productType": "Серьги",
+      "collectionId": "collection_4855349e9f2c44cb8a0fd82f79624432",
+      "category": "Серьги",
+      "group": "Серьги",
+      "collection": "Осень | Пустой ценник 1111",
+      "name": "«Жёлудь»",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "«Жёлудь»",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/d82d03a49dd2f785d53c54f933882ed7e8151cd8/images/jewelry/%D0%BE%D1%81%D0%B5%D0%BD%D1%8C-%D0%BF%D1%83%D1%81%D1%82%D0%BE%D0%B9-%D1%86%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA-1111-cc97c360/storefront/DM-144-af7c41f8.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "",
+        "price": "",
+        "cutout": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/e68d6eba68ca6f54cd749baa68dd66862cdc2026/images/jewelry/%D0%BE%D1%81%D0%B5%D0%BD%D1%8C-%D0%BF%D1%83%D1%81%D1%82%D0%BE%D0%B9-%D1%86%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA-1111-cc97c360/storefront/DM-144-4d335847.png"
+      },
+      "shop": "diamonds",
+      "id": 1796058486580,
+      "sku": "DM-144"
+    },
+    {
+      "section": "jewelry",
+      "productType": "Серьги",
+      "collectionId": "collection_4855349e9f2c44cb8a0fd82f79624432",
+      "category": "Серьги",
+      "group": "Серьги",
+      "collection": "Осень | Пустой ценник 1111",
+      "name": "«Клён»",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "«Клён»",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/c437e23fc671fee95d09f0acd4f06983f173967c/images/jewelry/%D0%BE%D1%81%D0%B5%D0%BD%D1%8C-%D0%BF%D1%83%D1%81%D1%82%D0%BE%D0%B9-%D1%86%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA-1111-cc97c360/storefront/DM-145-8d5d3d79.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "",
+        "price": "",
+        "cutout": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/3ca96ccc6f3183595b7747cfd639d0e4eac25648/images/jewelry/%D0%BE%D1%81%D0%B5%D0%BD%D1%8C-%D0%BF%D1%83%D1%81%D1%82%D0%BE%D0%B9-%D1%86%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA-1111-cc97c360/cutout/DM-145-1ca32b6f.png"
+      },
+      "shop": "diamonds",
+      "id": 1796058762400,
+      "sku": "DM-145"
+    },
+    {
+      "section": "jewelry",
+      "productType": "Серьги",
+      "collectionId": "collection_4855349e9f2c44cb8a0fd82f79624432",
+      "category": "Серьги",
+      "group": "Серьги",
+      "collection": "Осень | Пустой ценник 1111",
+      "name": "«Светлый дуб»",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "«Светлый дуб»",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/380b25ecb228870f79c600b1a7f934ddec0b3c0f/images/jewelry/%D0%BE%D1%81%D0%B5%D0%BD%D1%8C-%D0%BF%D1%83%D1%81%D1%82%D0%BE%D0%B9-%D1%86%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA-1111-cc97c360/storefront/DM-146-73c0557f.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "",
+        "price": "",
+        "cutout": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/d3060cd956e51dbbc5d4f6a240d6002a6f2405e4/images/jewelry/%D0%BE%D1%81%D0%B5%D0%BD%D1%8C-%D0%BF%D1%83%D1%81%D1%82%D0%BE%D0%B9-%D1%86%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA-1111-cc97c360/cutout/DM-146-9e446a86.png"
+      },
+      "shop": "diamonds",
+      "id": 1796058817920,
+      "sku": "DM-146"
+    },
+    {
+      "section": "jewelry",
+      "productType": "Тиара",
+      "collectionId": "collection_4855349e9f2c44cb8a0fd82f79624432",
+      "category": "Тиара",
+      "group": "Тиара",
+      "collection": "Осень | Пустой ценник 1111",
+      "name": "«Осень»",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "«Осень»",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/91949b33efffbddf52d8027aa358a203cfd5e292/images/jewelry/%D0%BE%D1%81%D0%B5%D0%BD%D1%8C-%D0%BF%D1%83%D1%81%D1%82%D0%BE%D0%B9-%D1%86%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA-1111-cc97c360/storefront/DM-147-64c01623.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "",
+        "price": "",
+        "cutout": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/3482f0db446dd243b8b327e9d3fa8684c81d7741/images/jewelry/%D0%BE%D1%81%D0%B5%D0%BD%D1%8C-%D0%BF%D1%83%D1%81%D1%82%D0%BE%D0%B9-%D1%86%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA-1111-cc97c360/cutout/DM-147-a1f32acb.png"
+      },
+      "shop": "diamonds",
+      "id": 1796058902743,
+      "sku": "DM-147"
+    },
+    {
+      "section": "jewelry",
+      "productType": "Серьги",
+      "collectionId": "collection_4855349e9f2c44cb8a0fd82f79624432",
+      "category": "Серьги",
+      "group": "Серьги",
+      "collection": "Осень | Пустой ценник 1111",
+      "name": "«Большое чудо»",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "«Большое чудо»",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/b67f5e182f248993dc405b303e665a561da76bf1/images/jewelry/%D0%BE%D1%81%D0%B5%D0%BD%D1%8C-%D0%BF%D1%83%D1%81%D1%82%D0%BE%D0%B9-%D1%86%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA-1111-cc97c360/storefront/DM-148-948eeb46.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "",
+        "price": "",
+        "cutout": ""
+      },
+      "shop": "diamonds",
+      "id": 1796059058122,
+      "sku": "DM-148"
     }
   ],
   "templates": [
@@ -3249,7 +3447,16 @@
       "DM-136": "1796038940066",
       "DM-137": "1796038988176",
       "DM-138": "1796039067157",
-      "DM-139": "1796039182093"
+      "DM-139": "1796039182093",
+      "DM-140": "1796043770524",
+      "DM-141": "1796043979489",
+      "DM-142": "1796058397968",
+      "DM-143": "1796058424122",
+      "DM-144": "1796058486580",
+      "DM-145": "1796058762400",
+      "DM-146": "1796058817920",
+      "DM-147": "1796058902743",
+      "DM-148": "1796059058122"
     }
   },
   "catalogName": "",
@@ -3281,7 +3488,16 @@
           "border": "#D1969A",
           "accent": "#D6A36A"
         },
-        "storefrontBackground": "#D1969A"
+        "storefrontBackground": "#17171D",
+        "storefrontColors": {
+          "collection": "#A75D67",
+          "background": "#17171D",
+          "cardBackground": "#292932",
+          "headingText": "#d5b9c5",
+          "lightText": "#b39ea9",
+          "extraAccent": "#76515C",
+          "borders": "#715663"
+        }
       },
       {
         "id": "collection_081a8a2de3184beba6cbc77861f590bb",
