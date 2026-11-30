@@ -3132,7 +3132,7 @@
         "section": "jewelry",
         "name": "Light in the night",
         "description": "Вы поднимаете голову, а там — бесконечность.\nВозможно ли отвести взгляд? От ночного неба — вполне, от вас с нашими украшениями?.. Вряд ли.\n\nКоллекция «Light in the night» не откроет ваших тайн, но вы будете сиять ярче любой звезды.",
-        "coverImage": "",
+        "coverImage": "https://github.com/hogsmeade-shops/diamonds/blob/main/images/jewelry/light-in-the-night-d7aa2dd8/11.2026%20(1).jpeg?raw=true",
         "storefrontPalette": {
           "primary": "#17171D",
           "background": "#D1969A",
@@ -3175,7 +3175,9 @@
         "id": "collection_7cb5c4e01b9f485fa1f1ebeafd05af3f",
         "section": "jewelry",
         "name": "Blue Feathers",
-        "description": ""
+        "description": "",
+        "coverImage": "https://github.com/hogsmeade-shops/diamonds/blob/main/images/jewelry/blue-feathers-a2b47775/11.2026%20(3).jpeg?raw=true",
+        "storefrontBackground": "#171416"
       },
       {
         "id": "collection_2cbca15951d34b19ba58f172718330a2",
