@@ -3214,6 +3214,50 @@
       "shop": "diamonds",
       "id": 1796059058122,
       "sku": "DM-148"
+    },
+    {
+      "section": "jewelry",
+      "productType": "Заколка",
+      "collectionId": "collection_fd900d85f6f74d5098bbaa3a66d3676f",
+      "category": "Заколка",
+      "group": "Заколка",
+      "collection": "Индивидуальный заказ",
+      "name": "Джунгарик-1",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "Джунгарик-1",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/2afaaff7c38a1c3de7a2605b794d56b7f95700ec/images/jewelry/%D0%B8%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7-07e6b5e5/storefront/DM-149-08b89ba7.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "",
+        "price": "",
+        "cutout": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/51ef2ba4ec86c7ac86367648250e3b5c2a8cf22a/images/jewelry/%D0%B8%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7-07e6b5e5/cutout/DM-149-ec3ba533.png"
+      },
+      "shop": "diamonds",
+      "id": 1796230977692,
+      "sku": "DM-149"
+    },
+    {
+      "section": "jewelry",
+      "productType": "Заколка",
+      "collectionId": "collection_fd900d85f6f74d5098bbaa3a66d3676f",
+      "category": "Заколка",
+      "group": "Заколка",
+      "collection": "Индивидуальный заказ",
+      "name": "Джунгарик-2",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "Джунгарик-2",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/bd72209c30e2ccc906ea071efb380b378d10a6ad/images/jewelry/%D0%B8%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7-07e6b5e5/storefront/DM-150-090367a8.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "",
+        "price": "",
+        "cutout": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/fae516dbfd503b86f0b6e601c9547cf9122194c1/images/jewelry/%D0%B8%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7-07e6b5e5/cutout/DM-150-45862a6e.png"
+      },
+      "shop": "diamonds",
+      "id": 1796231019342,
+      "sku": "DM-150"
     }
   ],
   "templates": [
@@ -3456,7 +3500,9 @@
       "DM-145": "1796058762400",
       "DM-146": "1796058817920",
       "DM-147": "1796058902743",
-      "DM-148": "1796059058122"
+      "DM-148": "1796059058122",
+      "DM-149": "1796230977692",
+      "DM-150": "1796231019342"
     }
   },
   "catalogName": "",
@@ -3552,6 +3598,21 @@
         "description": "Словить последние дары осени уже даже не съедобные, но определённо, что говорится, плюс вайб. Выберите себе свой талисман, что осень в следующем году встретить в 1111 раз лучше, чем в этот.",
         "coverImage": "",
         "storefrontBackground": "#171416"
+      },
+      {
+        "id": "collection_fd900d85f6f74d5098bbaa3a66d3676f",
+        "section": "jewelry",
+        "name": "Индивидуальный заказ",
+        "description": "",
+        "coverImage": "",
+        "storefrontBackground": "#171416",
+        "storefrontColors": {
+          "collection": "#A75D67",
+          "background": "#171416",
+          "cardBackground": "#302326",
+          "headingText": "#C4BFC1",
+          "lightText": "#E4D6D1"
+        }
       }
     ]
   }
