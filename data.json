@@ -3341,7 +3341,7 @@
           "cardTemplate": "[table][tr][td bg={{badgeBg}} border={{badgeBg}} align=center]\n[color=#FFF0F3][size=100]{{badge}}[/size][/color]\n[/td][/tr]\n[tr][td bg=#FFF0F3 border=#FFF0F3 align=center]\n[center][width=150][img]{{image}}[/img][/width][/center]\n[color=#5A2037][size=140][font=Georgia1]{{name}}[/font][/size][/color]\n{{#tagline}}[color=#5A2037][size=95]{{tagline}}[/size][/color]{{/tagline}}\n[/td][/tr]\n[tr][td bg={{paymentBg}} border={{paymentBg}} align=center]\n{{payment}}\n[/td][/tr][/table]"
         },
         "delivery_hogsmeade": {
-          "cardTemplate": "[deliveryDDK title=\"{{name}}\" collection=\"{{collection}}\" photo=\"{{image}}\"{{#cutout}} cutout=\"{{cutout}}\"{{/cutout}} recipient=\"{{recipient}}\"{{#sender}} sender=\"{{sender}}\"{{/sender}}]{{collectionDescription}}{{#note}} [quote]{{note}}[/quote]{{/note}}[/deliveryDDK][right][size=50]{{recipient}}[/size][/right]"
+          "cardTemplate": "[deliveryDDK title=\"{{name}}\" collection=\"{{collection}}\" photo=\"{{image}}\"{{#cutout}} cutout=\"{{cutout}}\"{{/cutout}}][ddkTo]{{recipient}}[/ddkTo]{{#sender}}[ddkFrom]{{sender}}[/ddkFrom]{{/sender}}[ddkBody]{{collectionDescription}}{{#note}} [quote]{{note}}[/quote]{{/note}}[/ddkBody][/deliveryDDK]"
         },
         "delivery_hogwarts": {
           "cardTemplate": "[b]{{name}}[/b]\n[img]{{image}}[/img]\n{{collectionDescription}}\n{{payment}}"
