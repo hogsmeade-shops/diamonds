@@ -3258,6 +3258,50 @@
       "shop": "diamonds",
       "id": 1796231019342,
       "sku": "DM-150"
+    },
+    {
+      "section": "jewelry",
+      "productType": "Брошь",
+      "collectionId": "collection_fd900d85f6f74d5098bbaa3a66d3676f",
+      "category": "Брошь",
+      "group": "Брошь",
+      "collection": "Индивидуальный заказ",
+      "name": "Булавка \"Помело\"",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "Булавка \"Помело\"",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/6c039411e330e24b070922cf0286da12e63f159b/images/jewelry/%D0%B8%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7-07e6b5e5/storefront/DM-151-ac7cc363.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "",
+        "price": "",
+        "cutout": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/3b212bafe1dfb02d9f625f426060b7f2eec1da27/images/jewelry/%D0%B8%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7-07e6b5e5/cutout/DM-151-053c709c.png"
+      },
+      "shop": "diamonds",
+      "id": 1796416261016,
+      "sku": "DM-151"
+    },
+    {
+      "section": "jewelry",
+      "productType": "Подвеска",
+      "collectionId": "collection_fd900d85f6f74d5098bbaa3a66d3676f",
+      "category": "Подвеска",
+      "group": "Подвеска",
+      "collection": "Индивидуальный заказ",
+      "name": "Вульф",
+      "templateId": "diamonds-jewelry",
+      "fieldData": {
+        "name": "Вульф",
+        "image": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/56c7e6f67e7f651659ca914aadb6083eec160dbe/images/jewelry/%D0%B8%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7-07e6b5e5/storefront/DM-152-a4568901.png",
+        "tagline": "",
+        "composition": "",
+        "badge": "",
+        "price": "",
+        "cutout": "https://raw.githubusercontent.com/hogsmeade-shops/diamonds/3bc35932cbc93c8346fe47b7ed8d00253bf37a23/images/jewelry/%D0%B8%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7-07e6b5e5/cutout/DM-152-2b573faa.png"
+      },
+      "shop": "diamonds",
+      "id": 1796416330392,
+      "sku": "DM-152"
     }
   ],
   "templates": [
@@ -3502,7 +3546,9 @@
       "DM-147": "1796058902743",
       "DM-148": "1796059058122",
       "DM-149": "1796230977692",
-      "DM-150": "1796231019342"
+      "DM-150": "1796231019342",
+      "DM-151": "1796416261016",
+      "DM-152": "1796416330392"
     }
   },
   "catalogName": "",
