@@ -4528,6 +4528,21 @@
           "borders": "#725A60",
           "accents": "#D6B49C"
         }
+      },
+      {
+        "id": "collection_5b2ec88c78c44fe89425b1866feae392",
+        "section": "jewelry",
+        "name": "Рождественская ярмарка",
+        "description": "",
+        "coverImage": "",
+        "storefrontBackground": "#171416",
+        "storefrontColors": {
+          "collection": "#A75D67",
+          "background": "#171416",
+          "cardBackground": "#302326",
+          "headingText": "#C4BFC1",
+          "lightText": "#E4D6D1"
+        }
       }
     ]
   }
