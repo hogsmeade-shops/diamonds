@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F4E9E1">
+  <title>LUCKY LAMB — Christmas Advent Calendar | Diamond's</title>
+  <meta name="description" content="12 little treasures. 12 wishes. A little Christmas magic. LUCKY LAMB by Diamond's.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ivory:#F4E9E1; --blush:#E8CDD0; --pearl:#FBF8F3;
+      --champagne:#D8C1AC; --gold:#C5A17E; --dusty:#A98282;
+      --ink:#765B56; --muted:#A58B80; --line:rgba(169,130,130,.28);
+      --shadow:0 22px 65px rgba(111,77,69,.13);
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      margin:0; color:var(--ink); background:var(--ivory);
+      font-family:"DM Sans",sans-serif; font-weight:300;
+      background-image: radial-gradient(rgba(169,130,130,.10) .55px, transparent .55px);
+      background-size:7px 7px;
+    }
+    button { font:inherit; }
+    .page { width:min(1120px, calc(100% - 38px)); margin:auto; }
+    .hero { text-align:center; padding:48px 0 24px; position:relative; }
+    .eyebrow { font-size:10px; letter-spacing:.28em; text-transform:uppercase; color:var(--dusty); }
+    .brand-mark { width:42px; height:42px; margin:0 auto 13px; color:var(--gold); }
+    h1 { font-family:"Cormorant Garamond",serif; font-size:clamp(48px,8vw,82px); line-height:.83; font-weight:500; letter-spacing:.075em; margin:10px 0 14px; color:#8C6B67; }
+    .subtitle { font-family:"Cormorant Garamond",serif; font-style:italic; font-size:clamp(18px,2.4vw,24px); color:#9B7C75; margin:0 0 15px; }
+    .intro { font-size:11px; letter-spacing:.19em; text-transform:uppercase; color:var(--muted); }
+    .banner-rule { display:flex; align-items:center; justify-content:center; gap:13px; margin:22px auto 0; color:var(--gold); font-size:13px; letter-spacing:.12em; }
+    .banner-rule:before,.banner-rule:after { content:""; width:min(100px,18vw); height:1px; background:linear-gradient(90deg,transparent,var(--gold)); }
+    .banner-rule:after { transform:scaleX(-1); }
+    .chest-wrap { width:min(460px,90%); margin:28px auto 15px; position:relative; }
+    .chest-wrap img { display:block; width:100%; max-height:260px; object-fit:contain; filter:drop-shadow(0 13px 18px rgba(119,82,72,.12)); }
+    .chest-fallback { display:none; padding:20px; border:1px solid var(--line); border-radius:18px; background:rgba(251,248,243,.58); font-family:"Cormorant Garamond",serif; font-size:22px; color:var(--dusty); }
+    .section-heading { text-align:center; margin:34px 0 20px; }
+    .section-heading h2 { font:500 30px "Cormorant Garamond",serif; letter-spacing:.08em; margin:0 0 5px; color:#8C6B67; }
+    .section-heading p { margin:0; color:var(--muted); font-size:11px; letter-spacing:.12em; text-transform:uppercase; }
+    .calendar { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:17px; max-width:900px; margin:0 auto; }
+    .gift-door {
+      position:relative; border:1px solid rgba(197,161,126,.66); border-radius:5px 5px 13px 13px;
+      min-height:180px; padding:13px 12px 14px; cursor:pointer; overflow:hidden;
+      background:linear-gradient(145deg,#F5DDE0 0%,#E8CDD0 57%,#E3C3C7 100%);
+      box-shadow:0 8px 18px rgba(130,92,86,.08), inset 0 0 0 4px rgba(251,248,243,.24);
+      transition:transform .28s ease, box-shadow .28s ease, background .28s ease;
+      color:#936F68; display:flex; flex-direction:column; align-items:center; justify-content:space-between;
+    }
+    .gift-door:before { content:""; position:absolute; inset:8px; border:1px solid rgba(255,250,244,.65); border-radius:2px 2px 9px 9px; pointer-events:none; }
+    .gift-door:after { content:""; position:absolute; top:-25%; left:-45%; width:35%; height:150%; transform:rotate(25deg); background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent); transition:left .55s ease; }
+    .gift-door:hover { transform:translateY(-5px); box-shadow:0 15px 28px rgba(130,92,86,.16), inset 0 0 0 4px rgba(251,248,243,.34); }
+    .gift-door:hover:after { left:120%; }
+    .gift-door:focus-visible { outline:3px solid var(--gold); outline-offset:4px; }
+    .gift-door .number { font:500 clamp(31px,4vw,43px) "Cormorant Garamond",serif; line-height:1; position:relative; z-index:1; }
+    .gift-door .mini-bow { width:40px; height:30px; position:relative; margin:2px 0; z-index:1; }
+    .mini-bow:before,.mini-bow:after { content:""; position:absolute; width:17px; height:12px; border:1.5px solid var(--gold); border-radius:80% 20% 75% 25%; top:6px; }
+    .mini-bow:before { left:2px; transform:rotate(24deg); }
+    .mini-bow:after { right:2px; transform:scaleX(-1) rotate(24deg); }
+    .mini-bow i { position:absolute; width:7px; height:7px; border:1.5px solid var(--gold); border-radius:50%; left:16px; top:10px; }
+    .door-label { font-size:8px; letter-spacing:.2em; text-transform:uppercase; position:relative; z-index:1; }
+    .gift-door.is-open { background:linear-gradient(145deg,#F9F3EC,#F1E5DB 65%,#E8D8CA); box-shadow:inset 0 0 0 4px rgba(197,161,126,.12),0 5px 13px rgba(130,92,86,.05); }
+    .gift-door.is-open:before { border-color:rgba(197,161,126,.65); }
+    .gift-door.is-open .mini-bow { opacity:.45; transform:translateY(-2px) scale(.92); }
+    .gift-door.is-open .door-label { color:#A98282; }
+    .gift-door .open-stamp { display:none; position:absolute; right:12px; top:11px; font-size:9px; letter-spacing:.13em; color:#A98282; z-index:2; }
+    .gift-door.is-open .open-stamp { display:block; }
+    .calendar-note { text-align:center; margin:23px 0 0; font:italic 20px "Cormorant Garamond",serif; color:#A17F78; }
+    .sound-control { display:inline-flex; align-items:center; gap:8px; border:1px solid var(--line); border-radius:30px; padding:9px 14px; background:rgba(251,248,243,.55); color:#96766F; cursor:pointer; font-size:10px; letter-spacing:.12em; text-transform:uppercase; transition:background .2s; }
+    .sound-control:hover { background:var(--pearl); }
+    .footer { text-align:center; padding:40px 0 32px; color:var(--muted); }
+    .footer-brand { font:500 24px "Cormorant Garamond",serif; letter-spacing:.15em; color:#94736C; }
+    .footer small { display:block; font-size:9px; letter-spacing:.16em; text-transform:uppercase; margin-top:7px; }
+    .footer .sound-control { margin-top:20px; }
+    .modal {
+      position:fixed; inset:0; z-index:20; display:none; align-items:center; justify-content:center;
+      padding:20px; background:rgba(75,54,51,.42); backdrop-filter:blur(7px);
+    }
+    .modal.show { display:flex; animation:fadeIn .25s ease both; }
+    .modal-panel {
+      position:relative; width:min(560px,100%); max-height:min(92vh,850px); overflow:auto;
+      background:var(--pearl); border:1px solid rgba(197,161,126,.65); border-radius:17px;
+      box-shadow:var(--shadow); padding:28px clamp(18px,5vw,42px) 30px; text-align:center;
+      background-image:radial-gradient(rgba(169,130,130,.09) .55px,transparent .55px); background-size:7px 7px;
+    }
+    .modal-panel:before { content:""; position:absolute; inset:8px; border:1px solid rgba(197,161,126,.32); border-radius:11px; pointer-events:none; }
+    .close-modal { position:absolute; right:17px; top:15px; z-index:3; border:0; background:transparent; color:#A98282; font-size:25px; cursor:pointer; line-height:1; padding:5px; }
+    .modal-kicker { font-size:9px; letter-spacing:.24em; text-transform:uppercase; color:var(--dusty); margin:2px 0 8px; }
+    .modal-title { font:500 32px "Cormorant Garamond",serif; color:#8C6B67; letter-spacing:.06em; margin:0 0 5px; }
+    .modal-subtitle { font:italic 18px "Cormorant Garamond",serif; color:#A17F78; margin:0 0 17px; }
+    .box-stage { min-height:280px; display:flex; align-items:center; justify-content:center; position:relative; cursor:pointer; }
+    .box-stage img { max-width:100%; width:auto; max-height:290px; object-fit:contain; filter:drop-shadow(0 14px 17px rgba(117,81,73,.13)); transition:transform .35s ease,opacity .35s ease; }
+    .box-stage:hover img { transform:translateY(-5px) scale(1.025); }
+    .box-stage .fallback-box { width:190px; height:150px; position:relative; background:linear-gradient(145deg,#F1D4D7,#E3BCC2); border:1px solid var(--gold); border-radius:5px 5px 12px 12px; box-shadow:0 16px 25px rgba(117,81,73,.13); }
+    .fallback-box:before { content:""; position:absolute; left:calc(50% - 8px); top:0; width:16px; height:100%; background:rgba(197,161,126,.6); }
+    .fallback-box:after { content:""; position:absolute; top:-25px; left:calc(50% - 34px); width:68px; height:32px; border:2px solid var(--gold); border-radius:50% 50% 10% 10%; }
+    .fallback-box span { position:absolute; top:55px; left:0; right:0; text-align:center; font:500 20px "Cormorant Garamond",serif; color:#936F68; }
+    .tap-hint { font-size:10px; letter-spacing:.16em; text-transform:uppercase; color:#A98282; margin:8px 0 0; }
+    .jewel-image-wrap { display:none; margin:12px auto 17px; width:min(100%,390px); }
+    .jewel-image-wrap img { display:block; width:100%; max-height:310px; object-fit:contain; mix-blend-mode:multiply; }
+    .jewel-image-wrap.visible { display:block; animation:riseIn .6s ease both; }
+    .story { display:none; max-width:410px; margin:0 auto; animation:riseIn .55s ease both; }
+    .story.visible { display:block; }
+    .story h3 { font:500 32px "Cormorant Garamond",serif; letter-spacing:.07em; color:#8C6B67; margin:0 0 6px; }
+    .story .type { font-size:9px; letter-spacing:.2em; text-transform:uppercase; color:#A98282; margin-bottom:13px; }
+    .story .poetic { font:italic 19px "Cormorant Garamond",serif; color:#9B7C75; margin:0 0 10px; }
+    .story .description { font-size:12px; line-height:1.8; color:#806B65; margin:0; }
+    .modal-actions { margin-top:22px; display:flex; justify-content:center; gap:10px; flex-wrap:wrap; }
+    .action-btn { border:1px solid var(--gold); background:transparent; color:#96766F; border-radius:30px; padding:11px 20px; font-size:9px; letter-spacing:.16em; text-transform:uppercase; cursor:pointer; transition:all .2s; }
+    .action-btn.primary { background:#E8CDD0; border-color:#D7B5B6; color:#805F5D; }
+    .action-btn:hover { transform:translateY(-2px); background:#F1E3DD; }
+    .hidden { display:none !important; }
+    .toast { position:fixed; bottom:18px; left:50%; transform:translate(-50%,20px); opacity:0; pointer-events:none; z-index:40; padding:10px 16px; border-radius:30px; background:#8C6B67; color:#fffaf4; font-size:11px; transition:.3s; }
+    .toast.show { opacity:1; transform:translate(-50%,0); }
+    @keyframes fadeIn { from{opacity:0} to{opacity:1} }
+    @keyframes riseIn { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:translateY(0)} }
+    @keyframes sparkle { 0%,100%{opacity:.35;transform:scale(.8)} 50%{opacity:1;transform:scale(1.15)} }
+    @media(max-width:700px) {
+      .hero { padding-top:34px; }
+      .chest-wrap { margin-top:20px; }
+      .calendar { grid-template-columns:repeat(3,minmax(0,1fr)); gap:11px; }
+      .gift-door { min-height:145px; padding:11px 8px; }
+      .gift-door .number { font-size:36px; }
+      .modal-panel { padding-top:27px; }
+      .box-stage { min-height:230px; }
+      .box-stage img { max-height:230px; }
+    }
+    @media(max-width:390px) {
+      .page { width:calc(100% - 24px); }
+      .calendar { gap:8px; }
+      .gift-door { min-height:128px; }
+      .gift-door .number { font-size:32px; }
+      .door-label { font-size:7px; }
+    }
+    @media(prefers-reduced-motion:reduce) {
+      *,*:before,*:after { scroll-behavior:auto !important; animation-duration:.01ms !important; transition-duration:.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="eyebrow">Diamond's Christmas Collection</div>
+      <h1>LUCKY LAMB</h1>
+      <p class="subtitle">A little magic for the year ahead.</p>
+      <div class="intro">12 украшений · 12 желаний</div>
+      <div class="banner-rule">✧ &nbsp; АДВЕНТ КАЛЕНДАРЬ &nbsp; ✧</div>
+      <div class="chest-wrap">
+        <img src="images/shktlk1.png" alt="LUCKY LAMB advent chest" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      </div>
+    </header>
+
+    <section aria-labelledby="calendar-title">
+      <div class="section-heading">
+        <h2 id="calendar-title">Открывайть по очереди или сразу все - ваше право.</h2>
+        <p>Ни одна козочка или овечка не сбежит</p>
+      </div>
+      <div class="calendar" id="calendar" aria-label="12 advent gifts"></div>
+      <p class="calendar-note">И пусть каждое желание окажется.</p>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-brand">DIAMOND'S</div>
+      <small>LUCKY LAMB · A Christmas Jewelry Collection</small>
+      <button class="sound-control" id="soundToggle" type="button" aria-pressed="false">
+        <span id="soundIcon">♪</span><span id="soundLabel">Sound off</span>
+      </button>
+    </footer>
+  </main>
+
+  <div class="modal" id="giftModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <button class="close-modal" id="closeModal" aria-label="Close">×</button>
+      <div class="modal-kicker" id="modalKicker">A LITTLE SURPRISE</div>
+      <h2 class="modal-title" id="modalTitle">Your little surprise awaits…</h2>
+      <p class="modal-subtitle" id="modalSubtitle">A gift chosen just for you.</p>
+
+      <div class="box-stage" id="boxStage" role="button" tabindex="0" aria-label="Open the gift box">
+        <img id="wrappedImage" src="" alt="Jewelry gift in its box">
+        <div class="fallback-box" id="fallbackBox"><span>LUCKY LAMB</span></div>
+      </div>
+      <p class="tap-hint" id="tapHint">Tap the little box to reveal your gift</p>
+      <div class="jewel-image-wrap" id="jewelImageWrap">
+       <img id="unwrappedImage" src="" alt="Jewelry">
+      </div>
+      <div class="modal-actions">
+        <button class="action-btn" id="backButton" type="button">Back to calendar</button>
+        <button class="action-btn primary hidden" id="againButton" type="button">See the gift again</button>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script>
+    // Product names and stories are intentionally editable placeholders.
+    // Replace them with approved product names, copy and characteristics when ready.
+    const gifts = [
+      {n:1, type:"Earrings", wrapped:"1earrings.png", plain:"1earrings2.png", name:"День 1"},
+      {n:2, type:"Ring", wrapped:"2ring.png", plain:"2ring2.png", name:"День 2"},
+      {n:3, type:"Ring", wrapped:"3ring.png", plain:"3ring2.png", name:"День 3"},
+      {n:4, type:"Necklace", wrapped:"4necklace.png", plain:"4necklace2.png", name:"День 4"},
+      {n:5, type:"Hair accessory", wrapped:"5barrette.png", plain:"5barrette2.png", name:"День 5"},
+      {n:6, type:"Ring", wrapped:"6ring.png", plain:"6ring2.png", name:"День 6"},
+      {n:7, type:"Necklace", wrapped:"7necklace.png", plain:"7necklace2.png", name:"День 7"},
+      {n:8, type:"Bracelet", wrapped:"8bracelet.png", plain:"8bracelet2.png", name:"День 8"},
+      {n:9, type:"Earrings", wrapped:"9earrings.png", plain:"9earrings2.png", name:"День 9"},
+      {n:10, type:"Bracelet", wrapped:"10bracelet.png", plain:"10bracelet2.png", name:"День 10"},
+      {n:11, type:"Bracelet", wrapped:"11bracelet.png", plain:"11bracelet2.png", name:"День 11"},
+      {n:12, type:"Hair accessory", wrapped:"12barrette.png", plain:"12barrette2.png", name:"День 12"}
+    ];
+
+    const calendar = document.getElementById("calendar");
+    const unwrappedImage = document.getElementById("unwrappedImage");
+    const jewelImageWrap = document.getElementById("jewelImageWrap");
+    const modal = document.getElementById("giftModal");
+    const boxStage = document.getElementById("boxStage");
+    const wrappedImage = document.getElementById("wrappedImage");
+    const fallbackBox = document.getElementById("fallbackBox");        const tapHint = document.getElementById("tapHint");
+    const againButton = document.getElementById("againButton");
+    const backButton = document.getElementById("backButton");
+    const closeModal = document.getElementById("closeModal");
+    const soundToggle = document.getElementById("soundToggle");
+    let activeGift = null;
+    let soundEnabled = false;
+    let audioContext = null;
+    const STORAGE_KEY = "lucky-lamb-opened-v1";
+    let opened = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"));
+
+    function renderCalendar() {
+      calendar.innerHTML = "";
+      gifts.forEach(gift => {
+        const isOpen = opened.has(gift.n);
+        const button = document.createElement("button");
+        button.className = "gift-door" + (isOpen ? " is-open" : "");
+        button.type = "button";
+        button.setAttribute("aria-label", `Gift ${gift.n}${isOpen ? ", already opened" : ", open gift"}`);
+        button.innerHTML = `<span class="open-stamp">OPENED</span><span class="number">${String(gift.n).padStart(2,"0")}</span><span class="mini-bow" aria-hidden="true"><i></i></span><span class="door-label">${isOpen ? "Your treasure" : "Open me"}</span>`;
+        button.addEventListener("click", () => openGift(gift));
+        calendar.appendChild(button);
+      });
+    }
+
+    function openGift(gift) {
+  activeGift = gift;
+  const isAlreadyOpen = opened.has(gift.n);
+
+  document.getElementById("modalKicker").textContent =
+    `GIFT NO. ${String(gift.n).padStart(2, "0")}`;
+
+  document.getElementById("modalTitle").textContent =
+    isAlreadyOpen ? gift.name : "Your little surprise awaits…";
+
+  document.getElementById("modalSubtitle").textContent =
+    isAlreadyOpen
+      ? "A little treasure from LUCKY LAMB."
+      : "A gift chosen just for you.";
+
+  wrappedImage.src = `images/${gift.wrapped}`;
+  wrappedImage.alt = `${gift.type} in its gift packaging`;
+  wrappedImage.style.display = "block";
+
+  wrappedImage.onerror = () => {
+    wrappedImage.style.display = "none";
+    fallbackBox.style.display = "block";
+  };
+
+  wrappedImage.onload = () => {
+    wrappedImage.style.display = "block";
+    fallbackBox.style.display = "none";
+  };
+
+  fallbackBox.style.display = "none";
+
+  modal.classList.add("show");
+  document.body.style.overflow = "hidden";
+
+  jewelImageWrap.classList.remove("visible");
+
+  if (isAlreadyOpen) {
+    revealGift(true);
+  } else {
+    boxStage.style.display = "flex";
+    tapHint.style.display = "block";
+    againButton.classList.add("hidden");
+    backButton.textContent = "Back to calendar";
+  }
+
+  playTone(520, .07);
+  closeModal.focus();
+}
+
+function revealGift(skipAnimation = false) {
+  if (!activeGift) return;
+
+  opened.add(activeGift.n);
+  localStorage.setItem(STORAGE_KEY, JSON.stringify([...opened]));
+  renderCalendar();
+
+  // Полностью скрываем коробочку
+  boxStage.style.display = "none";
+  wrappedImage.style.display = "none";
+  fallbackBox.style.display = "none";
+  tapHint.style.display = "none";
+
+  document.getElementById("modalKicker").textContent =
+    `GIFT NO. ${String(activeGift.n).padStart(2, "0")} · DISCOVERED`;
+
+  document.getElementById("modalTitle").textContent = activeGift.name;
+
+  document.getElementById("modalSubtitle").textContent =
+    "A little treasure from LUCKY LAMB.";
+
+  // Показываем фотографию украшения
+  unwrappedImage.src = `images/${activeGift.plain}`;
+  unwrappedImage.alt = activeGift.type + " — " + activeGift.name;
+
+  unwrappedImage.onerror = () => {
+    unwrappedImage.style.display = "none";
+  };
+
+  unwrappedImage.onload = () => {
+    unwrappedImage.style.display = "block";
+  };
+
+  jewelImageWrap.classList.add("visible");
+
+  againButton.classList.remove("hidden");
+  backButton.textContent = "Back to calendar";
+
+  if (!skipAnimation) playTone(760, .14);
+}
+
+    function closeGiftModal() {
+      modal.classList.remove("show");
+      document.body.style.overflow = "";
+      activeGift = null;
+    }
+
+   function replayGift() {
+  if (!activeGift) return;
+
+  const gift = activeGift;
+  jewelImageWrap.classList.remove("visible");
+  unwrappedImage.style.display = "none";
+
+  activeGift = gift;
+
+  boxStage.style.display = "flex";
+  tapHint.style.display = "block";
+
+  againButton.classList.add("hidden");
+  backButton.textContent = "Back to calendar";
+
+  document.getElementById("modalKicker").textContent =
+    `GIFT NO. ${String(gift.n).padStart(2, "0")}`;
+
+  document.getElementById("modalTitle").textContent =
+    "Your little surprise awaits…";
+
+  document.getElementById("modalSubtitle").textContent =
+    "A gift chosen just for you.";
+
+  wrappedImage.src = `images/${gift.wrapped}`;
+  wrappedImage.style.display = "block";
+  fallbackBox.style.display = "none";
+}
+
+    boxStage.addEventListener("click", () => revealGift(false));
+    boxStage.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); revealGift(false); } });
+    closeModal.addEventListener("click", closeGiftModal);
+    backButton.addEventListener("click", closeGiftModal);
+    againButton.addEventListener("click", replayGift);
+    modal.addEventListener("click", e => { if (e.target === modal) closeGiftModal(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape" && modal.classList.contains("show")) closeGiftModal(); });
+
+    function playTone(freq, duration) {
+      if (!soundEnabled) return;
+      try {
+        audioContext = audioContext || new (window.AudioContext || window.webkitAudioContext)();
+        const osc = audioContext.createOscillator();
+        const gain = audioContext.createGain();
+        osc.type = "sine"; osc.frequency.value = freq;
+        gain.gain.setValueAtTime(.0001, audioContext.currentTime);
+        gain.gain.exponentialRampToValueAtTime(.045, audioContext.currentTime + .015);
+        gain.gain.exponentialRampToValueAtTime(.0001, audioContext.currentTime + duration);
+        osc.connect(gain); gain.connect(audioContext.destination);
+        osc.start(); osc.stop(audioContext.currentTime + duration + .02);
+      } catch(e) {}
+    }
+    soundToggle.addEventListener("click", () => {
+      soundEnabled = !soundEnabled;
+      soundToggle.setAttribute("aria-pressed", String(soundEnabled));
+      document.getElementById("soundIcon").textContent = soundEnabled ? "♫" : "♪";
+      document.getElementById("soundLabel").textContent = soundEnabled ? "Sound on" : "Sound off";
+      if (soundEnabled) playTone(660, .12);
+    });
+
+    renderCalendar();
+  </script>
+</body>
+</html>
